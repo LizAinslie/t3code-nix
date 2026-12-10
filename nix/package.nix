@@ -48,7 +48,7 @@ stdenv.mkDerivation (finalAttrs: {
     cp -r usr/share $out/share
     substituteInPlace $out/share/applications/t3code.desktop \
       --replace-fail "\"/$appdir/t3code\"" t3code
-    find $out/opt/t3code -type d \( -name '*-musl' -o -name 'linux-arm64' \) -prune -exec rm -rf {} +
+    find $out/opt/t3code -type d \( -name '*-musl' -o -name 'musl_*' -o -name 'linux-arm64' -o -name 'linux_arm64' \) -prune -exec rm -rf {} +
     makeWrapper $out/opt/t3code/t3code $out/bin/t3code \
       --add-flags "\''${NIXOS_OZONE_WL:+\''${WAYLAND_DISPLAY:+--ozone-platform-hint=auto --enable-features=WaylandWindowDecorations}}"
     runHook postInstall
