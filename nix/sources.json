@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "0.1.0",
-    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.0/T3-Code-0.1.0-amd64.deb",
-    "hash": "sha512-kBToUbTCKjrUN8cL/1GI3eSMcktw7ZQAgkDqYIHXV7FCo4ipxLI7OKNzbUZy+QPvtN9krr3QDVMzk8b/mWtbCA=="
+    "version": "0.1.17",
+    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-amd64.deb",
+    "hash": "sha512-rKBmniaByRAr5fFWo8M2XysRHclWFcYLHFgQILgF73h/dCcL9yFETDlF8KnLGCNVMlBY0sR5aB4qAyE/61BaMg=="
   },
   "nightly": {
-    "version": "0.1.1-nightly.20261019.3360",
-    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.1-nightly.20261019.3360/T3-Code-0.1.1-nightly.20261019.3360-amd64.deb",
-    "hash": "sha512-A9k7av31RP149I2RtAVuVfw9dIT7kPfQj7amQ0Y6kch5a44j808mbuOG5G0j/kGkOV8YaRVCt91qDkPVnUCYkA=="
+    "version": "0.1.17-nightly.20261219.6451",
+    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261219.6451/T3-Code-0.1.17-nightly.20261219.6451-amd64.deb",
+    "hash": "sha512-V8BDy1rBg9qKc0ytzQEzcuMY/Dpe+bdPGF0Y18ODy67sSYRBhQLh9444DyISkF0bE0SdZCAihbADS60BluSrFw=="
   }
 }
